@@ -3,6 +3,11 @@ Various parts for replacement of stock parts or modification of the M7R.
 
 ![IMG_20251223_104614](https://github.com/user-attachments/assets/7120b50d-fd6d-420a-b201-0e9a47c8a2b0)
 
+<br>
+<br>
+<img width="2010" height="1152" alt="IMG_20260124_122732" src="https://github.com/user-attachments/assets/5a977140-fe96-47b9-b10a-52fff10d9962" />
+
+
 > ## Licensing:
 > This work is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
 To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
