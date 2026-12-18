@@ -8,3 +8,5 @@
 |midi tail servo bridge | Adapter for 15mm tail servo. Print FDM (PLA, PETG, other) or SLS/MJF. It requires M2.5x5 inserts.|
 |  |  <img width="310" height="398" alt="midi tail servo" src="https://github.com/user-attachments/assets/9c4405e0-0fe2-4043-a5ea-166bf43bae53" /> |
 |XDfly 195 support | Print FDM (PLA, PETG, other) or SLS/MJF. Screws for plastic 2.6x8 are required.|
+|  | <img width="1459" height="937" alt="xdfly 195 mount" src="https://github.com/user-attachments/assets/d1e3e5c6-420c-4e44-8485-1deeba70c611" /> |
+
